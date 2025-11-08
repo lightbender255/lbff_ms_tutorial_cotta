@@ -1,0 +1,67 @@
+# .gitignore for TypeScript/JavaScript, VSCode, Node, and Minecraft development
+# Tailored for the `cotta` project
+
+# Node / JavaScript
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+pnpm-debug.log*
+package-lock.json
+
+# Build outputs
+dist/
+build/
+out/
+lib/
+coverage/
+*.tsbuildinfo
+.parcel-cache/
+.next/
+.cache/
+
+# Environment
+.env
+.env.*
+local.env
+
+# Logs
+*.log
+logs/
+
+# VSCode
+.vscode/
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Minecraft related
+# package files and exported worlds/packs
+*.mcpack
+*.mcworld
+*.mcaddon
+*.mcmeta
+*.mcpack.zip
+*.mcworld.zip
+
+# Development pack folders (commonly used outside the repo during testing)
+development_behavior_packs/
+development_resource_packs/
+
+# Pack build artifacts
+*.zip
+*.mcpack
+
+# Misc
+*.tgz
