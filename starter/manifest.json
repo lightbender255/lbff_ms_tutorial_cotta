@@ -1,0 +1,26 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "LBFF Cotta Tutorial",
+    "description": "LBFF MS Cotta Tutorial Pack",
+    "uuid": "a1b2c3d4-e5f6-4a7b-8c9d-0a1b2c3d4e5f",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 30]
+  },
+  "modules": [
+    {
+      "description": "Script resources",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "b2c3d4e5-f6a7-4b8c-9d0e-1b2c3d4e5f60",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ]
+}
